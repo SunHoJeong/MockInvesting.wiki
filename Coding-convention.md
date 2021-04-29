@@ -1,1 +1,1 @@
-Welcome to the MockInvesting wiki!
+https://kotlinlang.org/docs/coding-conventions.html#configure-style-in-ide
